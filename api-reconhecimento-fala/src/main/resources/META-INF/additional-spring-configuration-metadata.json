@@ -1,0 +1,39 @@
+{
+  "properties": [
+    {
+      "name": "speech.provider",
+      "type": "java.lang.String",
+      "description": "Provedor ativo de Speech-to-Text ('stub' para execucao local offline sem chave, ou 'groq' para integracao real com Groq Whisper).",
+      "defaultValue": "stub"
+    },
+    {
+      "name": "groq.api.url",
+      "type": "java.lang.String",
+      "description": "URL do endpoint de transcricao de audio da API da Groq.",
+      "defaultValue": "https://api.groq.com/openai/v1/audio/transcriptions"
+    },
+    {
+      "name": "groq.api.key",
+      "type": "java.lang.String",
+      "description": "Chave de API da Groq fornecida exclusivamente via variavel de ambiente GROQ_API_KEY."
+    },
+    {
+      "name": "groq.api.model",
+      "type": "java.lang.String",
+      "description": "Modelo Whisper utilizado na API da Groq.",
+      "defaultValue": "whisper-large-v3-turbo"
+    },
+    {
+      "name": "groq.api.connect-timeout-ms",
+      "type": "java.lang.Long",
+      "description": "Timeout de conexao HTTP em milissegundos para o RestClient da Groq (obrigatorio > 0).",
+      "defaultValue": 5000
+    },
+    {
+      "name": "groq.api.read-timeout-ms",
+      "type": "java.lang.Long",
+      "description": "Timeout de leitura HTTP em milissegundos para o RestClient da Groq (obrigatorio > 0).",
+      "defaultValue": 30000
+    }
+  ]
+}

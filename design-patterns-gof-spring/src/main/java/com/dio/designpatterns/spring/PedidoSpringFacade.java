@@ -4,6 +4,7 @@ import java.time.Instant;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.function.Function;
@@ -64,9 +65,9 @@ public class PedidoSpringFacade {
     }
 
     private String exigirTexto(String valor, String campo) {
-        return Optional.ofNullable(valor)
-                .map(String::trim)
-                .filter(texto -> !texto.isEmpty())
+        String texto = Objects.requireNonNullElse(valor, "").trim();
+        return Optional.of(texto)
+                .filter(t -> !t.isEmpty())
                 .orElseThrow(() -> new IllegalArgumentException("O campo '" + campo + "' e obrigatorio."));
     }
 }

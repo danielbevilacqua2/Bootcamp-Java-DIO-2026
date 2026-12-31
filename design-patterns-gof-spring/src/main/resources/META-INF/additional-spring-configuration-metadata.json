@@ -1,0 +1,10 @@
+{
+  "properties": [
+    {
+      "name": "app.ambiente",
+      "type": "java.lang.String",
+      "description": "Identificador do ambiente de execucao utilizado nas notificacoes de pedidos (ex.: PRODUCAO, HOMOLOGACAO).",
+      "defaultValue": "PRODUCAO"
+    }
+  ]
+}

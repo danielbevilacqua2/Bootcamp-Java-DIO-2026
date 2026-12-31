@@ -1,0 +1,39 @@
+# Build & Maven
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Temp
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDEs & Editors
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.apt_generated
+.sts4-cache
+
+# Docker & Local Overrides
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

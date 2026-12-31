@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: design-patterns-gof-spring
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8080
+  error:
+    include-stacktrace: never
+    include-exception: false
+
+app:
+  ambiente: PRODUCAO
